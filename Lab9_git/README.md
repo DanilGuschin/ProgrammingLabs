@@ -69,6 +69,7 @@
 25. Добавим в sort.c функцию main и массив int a[] = {4, 2, 0}:
 ![alt text](images/image-28.png)
 26. Посмотрим, что нам говорит git diff:
+
 ![alt text](images/image-29.png)
 ![alt text](images/image-30.png)
 27. Посмотрим, что нам говорит git diff --staged (он должен быть пустым):
@@ -78,6 +79,7 @@
 29. Удалим любое число из массива и еще раз проверим git diff и git diff --staged:
 ![alt text](images/image-33.png)
 ![alt text](images/image-34.png)
+
 Что произошло: сначала sort.c был Unmodified, а когда мы добавили в него массив, он стал Modified. Git diff выдавал нам вообще все строки, которые мы изменили, а git diff --staged ничего, так как в состоянии Staged не было ни одного файла. Когда мы сделали git add sort.c, этот файл попал в состояние Staged, и поэтому он отображался в git diff --staged. Когда мы удалили из массива число, изменения сразу отобразились в git diff, но не в git diff --staged, так как для измененной версии файла мы не делали git add sort.c. 
 30. Запустим git status и увидим, что sort.c присутствует в выводе дважды:
 ![alt text](images/image-35.png)
@@ -95,6 +97,7 @@
 36. Запустим git restore sort.c и посмотрим содержимое sort.c:
 ![alt text](images/image-40.png)
 ![alt text](images/image-41.png)
+
 Видим, что добавленный printf пропал
 37. Проверим git status:
 ![alt text](images/image-42.png)
