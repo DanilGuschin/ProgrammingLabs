@@ -41,22 +41,22 @@
 13. Создадим новую ветку:
 ![alt text](images/image-16.png)
 14. Используем git branch, чтобы увидеть новую созданную ветку:
-![alt text](image.png)
+![alt text](images/image.png)
 15. Проверим, как изменяется вывод git status при переключении между master и mybranch:
-![alt text](image-1.png)
-![alt text](image-2.png)
+![alt text](images/image-1.png)
+![alt text](images/image-2.png)
 16. Убедимся, что мы находимся на новой ветке, чтобы продолжить работу (текущая ветка помечена зеленым и звездочкой):
-![alt text](image-3.png)
+![alt text](images/image-3.png)
 17. Создадим новый файл file1.txt и файл со своим именем:
-![alt text](image-4.png)
+![alt text](images/image-4.png)
 18. Добавим и закоммитим эти файлы:
-![alt text](image-5.png)
+![alt text](images/image-5.png)
 19. Вернемся к ветке main и используем git log --oneline --graph --all, чтобы увидеть, что ваша ветка
 указывает на новый коммит, и что теперь у двух веток разные коммиты:
-![alt text](image-6.png)
+![alt text](images/image-6.png)
 20. Переключимся на ветку mybranch:
-![alt text](image-7.png)
+![alt text](images/image-7.png)
 21. Увидим, что file2.txt пропал:
-![alt text](image-8.png)
+![alt text](images/image-8.png)
 22. С помощью git diff main посмотрим разницу между двумя ветками:
-![alt text](image-9.png)
+![alt text](images/image-9.png)
