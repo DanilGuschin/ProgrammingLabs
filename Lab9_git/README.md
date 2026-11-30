@@ -68,13 +68,21 @@
 указывает на новый коммит, и что теперь у двух веток разные коммиты:
 
 ![alt text](images/image-23.png)
+
 20. Переключимся на ветку mybranch:
+
 ![alt text](images/image-24.png)
+
 21. Увидим, что file2.txt пропал:
+
 ![alt text](images/image-25.png)
+
 22. С помощью git diff main посмотрим разницу между двумя ветками:
+
 ![alt text](images/image-26.png)
+
 23. Закоммитим и запушим ветку mybranch:
+
 ![alt text](images/image-27.png)
 
 # На оценку 4
