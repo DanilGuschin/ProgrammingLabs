@@ -185,50 +185,58 @@
 
 39. Создадим файл greetings.txt, проиндексируем и закоммитим его:
 
-![alt text](image.png)
+![alt text](images/image-44.png)
 
 40. Закоммитим его:
 
-![alt text](image-1.png)
+![alt text](images/image-45.png)
 
 41. Добавим в этот же файл текст "hello" и снова проиндексируем и закоммитим:
 
-![alt text](image-2.png)
+![alt text](images/image-46.png)
 
 42. Создадим новую ветку features/uppercase и переключимся на нее:
 
-![alt text](image-3.png)
+![alt text](images/image-47.png)
 
 43. Посмотрим, что выведет git status:
 
-![alt text](image-4.png)
+![alt text](images/image-48.png)
 
 44. Изменим текст в greetings.txt на HELLO, добавим файл и закоммитим его:
 
-![alt text](image-5.png)
+![alt text](images/image-49.png)
 
 45. Посмотрим вывод git branch:
 
-![alt text](image-6.png)
+![alt text](images/image-50.png)
 
 46. Посмотрим вывод git log --oneline --graph --all:
 
-![alt text](image-7.png)
+![alt text](images/image-51.png)
 
 47. Переключимся на главную ветку:
 
-![alt text](image-8.png)
+![alt text](images/image-52.png)
 
 48. Сравним ветки:
 
 Содержмое файла greetings.txt в ветке main:
 
-![alt text](image-9.png)
+![alt text](images/image-53.png)
 
 В ветке mybranch:
 
-![alt text](image-10.png)
+![alt text](images/image-54.png)
 
 В ветке features/uppercase:
 
-![alt text](image-11.png)
+![alt text](images/image-55.png)
+
+49. Объединим все ветки и посмотрим содержимое файла greetings.txt
+
+![alt text](images/image-56.png)
+
+50. Удалим ветку features/uppercase и посмотрим вывод git log --oneline --graph –all:
+
+![alt text](images/image-57.png)
