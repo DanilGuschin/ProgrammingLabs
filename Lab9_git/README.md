@@ -5,35 +5,61 @@
 ![alt text](images/image.png)
 
 Выбираем основной текстовый редактор:
+
 ![alt text](images/image-1.png)
 
 # На оценку 3
 
 1. Используем git status для проверки, на какой ветке мы находимся:
+
 ![alt text](images/image-2.png)
+
 2. Посмотрим, как выглядит git log:
+
 ![alt text](images/image-3.png)
+
 3. Создадим новый файл sort.c и вставим туда функцию сортировки:
+
 ![alt text](images/image-4.png)
+
 4. Проверим, как теперь выглядит git status:
+
 ![alt text](images/image-5.png)
+
 5. Добавим файл sort.c в область stage и снова проверим git status:
+
 ![alt text](images/image-6.png)
+
 6. Закоммитим файл и проверим git status:
+
 ![alt text](images/image-7.png)
+
 7. Добавим комментарий в файл и еще раз проверим git status:
+
 ![alt text](images/image-8.png)
+
 ![alt text](images/image-9.png)
+
 8. Сделаем add для измененного файла и проверим git status:
+
 ![alt text](images/image-10.png)
+
 9. Изменим файл еще раз (удалим старый комментарий), сделаем коммит:
+
 ![alt text](images/image-11.png)
+
 10. Проверим, как сейчас выглядит git status и git log:
+
 ![alt text](images/image-12.png)
+
 ![alt text](images/image-13.png)
+
 11. Добавим в stage и закоммитим последнее изменение:
+
 ![alt text](images/image-14.png)
+
 12. Запушим всё в наш репозиторий:
+
 ![alt text](images/image-15.png)
 
 # Ветки
@@ -154,3 +180,55 @@
 38. Закоммитим и запушим mybranch:
 
 ![alt text](images/image-43.png)
+
+# Ветки и ff-merge
+
+39. Создадим файл greetings.txt, проиндексируем и закоммитим его:
+
+![alt text](image.png)
+
+40. Закоммитим его:
+
+![alt text](image-1.png)
+
+41. Добавим в этот же файл текст "hello" и снова проиндексируем и закоммитим:
+
+![alt text](image-2.png)
+
+42. Создадим новую ветку features/uppercase и переключимся на нее:
+
+![alt text](image-3.png)
+
+43. Посмотрим, что выведет git status:
+
+![alt text](image-4.png)
+
+44. Изменим текст в greetings.txt на HELLO, добавим файл и закоммитим его:
+
+![alt text](image-5.png)
+
+45. Посмотрим вывод git branch:
+
+![alt text](image-6.png)
+
+46. Посмотрим вывод git log --oneline --graph --all:
+
+![alt text](image-7.png)
+
+47. Переключимся на главную ветку:
+
+![alt text](image-8.png)
+
+48. Сравним ветки:
+
+Содержмое файла greetings.txt в ветке main:
+
+![alt text](image-9.png)
+
+В ветке mybranch:
+
+![alt text](image-10.png)
+
+В ветке features/uppercase:
+
+![alt text](image-11.png)
